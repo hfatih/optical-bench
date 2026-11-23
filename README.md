@@ -24,7 +24,7 @@
     <img src="https://img.shields.io/badge/Theme-Starlit%20%E2%9C%A6-e7a0b9?style=flat-square" alt="Starlit Theme">
     <img src="https://img.shields.io/badge/Dependencies-Zero%20%2F%20Pure%20Native-10B981?style=flat-square" alt="Zero Dependencies">
     <img src="https://img.shields.io/badge/Tests-11%2F11%20Passing-success?style=flat-square" alt="Tests">
-    <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="License MIT">
+    <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square" alt="GPL-3.0-only">
   </p>
   <p align="center">
     <img src="https://hits.sh/github.com/hfatih/optical-bench.svg?style=flat-square&label=views&color=e7a0b9" alt="Views">
@@ -261,13 +261,15 @@ optical-bench/
 │   ├── gl.js           # WebGL 2 shader pipeline & additive glow effects
 │   ├── ui.js           # Canvas interactions, HUD telemetry, dock & camera
 │   └── main.js         # Application bootstrap & animation loop
-└── LICENSE             # MIT License
+└── LICENSE             # GNU GPL v3.0
 ```
 
 ---
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [GNU GPL v3.0](LICENSE).
 
 Developed with ✦ by [Fatih Han](https://github.com/Hfatih).
+
+Project-owned code and original material in this revision are licensed under [GNU GPL v3.0](LICENSE) (GPL-3.0-only). Third-party code, fonts, imagery, data, and brand assets retain their own terms and attributions. [Previous license and copyright notice](licenses/previous-license.txt).
