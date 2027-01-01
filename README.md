@@ -273,3 +273,7 @@ Released under the [GNU GPL v3.0](LICENSE).
 Developed with ✦ by [Fatih Han](https://github.com/Hfatih).
 
 Project-owned code and original material in this revision are licensed under [GNU GPL v3.0](LICENSE) (GPL-3.0-only). Third-party code, fonts, imagery, data, and brand assets retain their own terms and attributions. [Previous license and copyright notice](licenses/previous-license.txt).
+
+## Attribution & Original Creator
+
+The original concept and initial version of this project were first created by [Avenox](https://github.com/avenoxai). This repository builds upon that original work with additional features, visual design updates, and ongoing maintenance.
